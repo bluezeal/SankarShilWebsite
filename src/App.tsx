@@ -5,6 +5,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import { Analytics } from '@vercel/analytics/react';
 import { AnimatedBackground } from './components/AnimatedBackground';
 import { Hero } from './components/Hero';
 import { Experience } from './components/Experience';
@@ -28,6 +29,7 @@ export default function App() {
   return (
     <div className="min-h-screen text-slate-100 selection:bg-cyan-500/30 font-sans">
       <AnimatedBackground />
+      <Analytics />
       <ContactModal isOpen={isContactOpen} onClose={() => setIsContactOpen(false)} />
       
       <AnimatePresence mode="wait">
